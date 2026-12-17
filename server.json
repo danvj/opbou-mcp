@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "nz.oplet.api/opbou",
+  "title": "Project Opbou — B2B Data, Verification & Compliance Tools",
+  "description": "B2B verification, tech-stack, TLS/DNS, GEO & SEC tools. Free preview + inline x402 USDC.",
+  "version": "0.1.2",
+  "websiteUrl": "https://api.oplet.nz/llms.txt",
+  "icons": [
+    {
+      "src": "https://api.oplet.nz/icons/opbou.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "128x128"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/danvj/opbou-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.oplet.nz/mcp"
+    }
+  ]
+}
