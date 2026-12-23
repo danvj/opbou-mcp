@@ -3,6 +3,7 @@
 [![MCP Endpoint](https://img.shields.io/badge/MCP-Streamable%20HTTP-blue)](https://api.oplet.nz/mcp)
 [![x402](https://img.shields.io/badge/x402-USDC%20on%20Base-0052FF)](https://api.oplet.nz/.well-known/x402)
 [![OpenAPI 3.1](https://img.shields.io/badge/OpenAPI-3.1-green)](https://api.oplet.nz/openapi.json)
+[![Live-Verified in Awesome MCP Servers](https://img.shields.io/badge/Live_Verified-Awesome_MCP_Servers-16a34a?style=flat-square&logo=github)](https://buttercannfly.github.io/awesome/mcp-servers/)
 
 **Project Opbou** is a hosted suite of deterministic, sub-second B2B data, verification, compliance, and AI-readiness microservices built by [Oplet](https://oplet.nz) (Auckland, New Zealand).
 
