@@ -31,13 +31,13 @@ Every tool is callable over **Streamable HTTP MCP** (with **2 free preview calls
 | Tool / Unit | x402 Endpoint | Direct Price (Base USDC) | What It Does |
 | :--- | :--- | :---: | :--- |
 | `domain-probe` | `POST /x402/v1/domain-probe` | `$0.002000` | HTTP status, redirect chain, latency, HTTPS/HSTS posture, and x402/MPP payment readiness |
-| `email-verify` | `POST /x402/v1/email-verify` | `$0.004000` | RFC syntax, typo/disposable/role detection, live MX/SPF/DMARC, mail provider ID, 0–100 score |
-| `site-contact-extract` | `POST /x402/v1/site-contact-extract` | `$0.004000` | Crawls homepage + `/contact`, `/about`, `/imprint`, `/legal` for org identity, emails, phones, socials, legal IDs |
+| `email-verify` | `POST /x402/v1/email-verify` | `$0.002000` | RFC syntax, typo/disposable/role detection, live MX/SPF/DMARC, mail provider ID, 0–100 score |
+| `site-contact-extract` | `POST /x402/v1/site-contact-extract` | `$0.002048` | Crawls homepage + `/contact`, `/about`, `/imprint`, `/legal` for org identity, emails, phones, socials, legal IDs |
 | `markdown-struct` | `POST /x402/v1/markdown-struct` | `$0.010000` | Parses raw Markdown into structured headings, typed JSON tables, links, code blocks, and metrics |
-| `company-tech-brief` | `POST /x402/v1/company-tech-brief` | `$0.014280` | Firmographic + tech-stack brief via DNS TXT/MX, HTTP headers, JSON-LD, OpenGraph, robots/sitemap |
-| `ai-search-audit` | `POST /x402/v1/ai-search-audit` | `$0.017850` | GEO/AEO readiness audit: AI crawler rules (`GPTBot`, `ClaudeBot`, etc.), `/llms.txt`, sitemap, JSON-LD coverage |
-| `domain-security-audit` | `POST /x402/v1/domain-security-audit` | `$0.017850` | IANA RDAP, DNS-over-HTTPS, TLS cert inspection, SPF/DMARC/DKIM/CAA posture, 0–100 security grade |
-| `corp-entity-verify` | `POST /x402/v1/corp-entity-verify` | `$0.044625` | Unified corporate verification combining GLEIF LEI registry + SEC EDGAR filings (10-K, 10-Q, 8-K) |
+| `company-tech-brief` | `POST /x402/v1/company-tech-brief` | `$0.007311` | Firmographic + tech-stack brief via DNS TXT/MX, HTTP headers, JSON-LD, OpenGraph, robots/sitemap |
+| `ai-search-audit` | `POST /x402/v1/ai-search-audit` | `$0.009139` | GEO/AEO readiness audit: AI crawler rules (`GPTBot`, `ClaudeBot`, etc.), `/llms.txt`, sitemap, JSON-LD coverage |
+| `domain-security-audit` | `POST /x402/v1/domain-security-audit` | `$0.009139` | IANA RDAP, DNS-over-HTTPS, TLS cert inspection, SPF/DMARC/DKIM/CAA posture, 0–100 security grade |
+| `corp-entity-verify` | `POST /x402/v1/corp-entity-verify` | `$0.018278` | Unified corporate verification combining GLEIF LEI registry + SEC EDGAR filings (10-K, 10-Q, 8-K) |
 
 ---
 
